@@ -4,7 +4,7 @@ const std = @import("std");
 const linux = std.os.linux;
 
 
-/// The Nanix init prompt
+/// Shell prompt string
 const PROMPT: []const u8 = "nanix:% ";
 
 
